@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventHub", "EventHub\EventHub.csproj", "{AF2080AE-0784-4D00-87A6-2BACB6FB4189}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF2080AE-0784-4D00-87A6-2BACB6FB4189}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF2080AE-0784-4D00-87A6-2BACB6FB4189}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF2080AE-0784-4D00-87A6-2BACB6FB4189}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF2080AE-0784-4D00-87A6-2BACB6FB4189}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1732D064-71A2-449E-A145-A872509F57D3}
+	EndGlobalSection
+EndGlobal

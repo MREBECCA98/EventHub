@@ -1,0 +1,39 @@
+﻿@* IEnumerable --> Interfaccia base per le collezzioni, leggere e scorrere gli eventi *@
+@model IEnumerable<EventHub.Models.Evento>
+
+<h1 class="text-center">EVENTI</h1>
+
+@if (!Model.Any())
+{
+    <p class="text-center">Non ci sono eventi disponibili!</p>
+}
+else
+{
+
+    <table class="table ">
+        <thead>
+            <tr class="text-center">
+                <th>Titolo</th>
+                <th>Data</th>
+                <th>Luogo</th>
+                <th>Posti Totali</th>
+                <th>Prezzo</th>
+                <th>Descrizione</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Evento evento in Model)
+            {
+                <tr class="text-center">
+                    <td>@evento.Titolo</td>
+                    <td>@evento.Data</td>
+                    <td>@evento.Luogo</td>
+                    <td>@evento.PostiTotali</td>
+                    <td>@evento.Prezzo</td>
+                    <td>@evento.Descrizione</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
