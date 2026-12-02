@@ -1,0 +1,51 @@
+﻿@*In questa pagina non si utilizza IEnumerable perchè abbiamo bisogno di creare un'evento, non della lista *@
+@model EventHub.Models.Evento
+
+<h1>Nuovo evento</h1>
+
+<form asp-action="Create" method="post">
+
+    @* titolo *@
+    <div>
+        <label asp-for="Titolo"></label>
+        <input asp-for="Titolo" />
+        <span asp-validation-for="Titolo"></span>
+    </div>
+
+    @* data *@
+    <div>
+        <label asp-for="Data"></label>
+        <input asp-for="Data" />
+        <span asp-validation-for="Data"></span>
+    </div>
+
+    @* Luogo *@
+    <div>
+        <label asp-for="Luogo"></label>
+        <input asp-for="Luogo" />
+        <span asp-validation-for="Luogo"></span>
+    </div>
+
+    @* Posti totali *@
+    <div>
+        <label asp-for="PostiTotali"></label>
+        <input asp-for="PostiTotali" />
+        <span asp-validation-for="PostiTotali"></span>
+    </div>
+
+    @*   Prezzo *@
+    <div>
+        <label asp-for="Prezzo"></label>
+        <input asp-for="Prezzo" />
+        <span asp-validation-for="Prezzo"></span>
+    </div>
+
+    @* Descrizione *@
+    <div>
+        <label asp-for="Descrizione"></label>
+        <input asp-for="Descrizione" />
+        <span asp-validation-for="Descrizione"></span>
+    </div>
+
+    <button type="submit"> Salva </button>
+</form>

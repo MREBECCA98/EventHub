@@ -28,10 +28,12 @@ namespace EventHub.Data.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
-                    b.Property<DateTime>("Data")
+                    b.Property<DateTime?>("Data")
+                        .IsRequired()
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Descrizione")
+                        .IsRequired()
                         .HasMaxLength(500)
                         .HasColumnType("nvarchar(500)");
 
@@ -40,10 +42,12 @@ namespace EventHub.Data.Migrations
                         .HasMaxLength(150)
                         .HasColumnType("nvarchar(150)");
 
-                    b.Property<int>("PostiTotali")
+                    b.Property<int?>("PostiTotali")
+                        .IsRequired()
                         .HasColumnType("int");
 
-                    b.Property<decimal>("Prezzo")
+                    b.Property<decimal?>("Prezzo")
+                        .IsRequired()
                         .HasColumnType("decimal(18,2)");
 
                     b.Property<string>("Titolo")
